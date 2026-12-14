@@ -23,7 +23,7 @@ STATIC_ASSETS = (
     "assets/app-lineup/kanlog.png",
     "assets/app-lineup/tatekae.png",
     "assets/app-lineup/kotoribiyori.png",
-    "assets/app-lineup/kuruma-henro.png",
+    "assets/app-lineup/kuruma-henro-route.png",
     "assets/app-lineup/koe.png",
 )
 
