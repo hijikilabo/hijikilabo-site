@@ -16,6 +16,15 @@ STATIC_ASSETS = (
     "assets/css/style.css",
     "assets/og.png",
     "assets/hero-layers-03a.webp",
+    "assets/app-lineup/hitome.png",
+    "assets/app-lineup/tsuzuri.png",
+    "assets/app-lineup/utsusu.png",
+    "assets/app-lineup/sekai-meguri.png",
+    "assets/app-lineup/kanlog.png",
+    "assets/app-lineup/tatekae.png",
+    "assets/app-lineup/kotoribiyori.png",
+    "assets/app-lineup/kuruma-henro.png",
+    "assets/app-lineup/koe.png",
 )
 
 

@@ -827,3 +827,77 @@ dd a {
     transition: none !important;
   }
 }
+
+/* The app introductions sit between the studio activities and its approach. */
+.development-apps {
+  padding-block: clamp(60px, 8vw, 108px);
+  border-bottom: 1px solid var(--line);
+}
+.development-apps .section-heading {
+  align-items: end;
+}
+.development-apps .section-heading > p {
+  max-width: 25em;
+}
+.development-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: clamp(20px, 3vw, 36px);
+  margin: 33px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.development-list > li {
+  min-width: 0;
+  border-top: 1px solid var(--line);
+}
+.development-app {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+  padding: 24px 0;
+}
+.development-icon {
+  display: block;
+  width: 58px;
+  height: 58px;
+  object-fit: cover;
+  border-radius: 13px;
+  box-shadow: 0 0 0 1px rgba(38, 60, 51, 0.12);
+}
+.development-app > div {
+  min-width: 0;
+}
+.development-app h3 {
+  font-size: 17px;
+  line-height: 1.52;
+  overflow-wrap: anywhere;
+}
+.development-app p {
+  margin-top: 5px;
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+@media (max-width: 900px) {
+  .development-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .development-list {
+    grid-template-columns: 1fr;
+    margin-top: 24px;
+  }
+  .development-app {
+    grid-template-columns: 50px minmax(0, 1fr);
+    padding-block: 17px;
+  }
+  .development-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 11px;
+  }
+}
