@@ -866,9 +866,6 @@ dd a {
   border-radius: 13px;
   box-shadow: 0 0 0 1px rgba(38, 60, 51, 0.12);
 }
-.development-icon.development-icon-donari {
-  border-radius: 25%;
-}
 .development-app > div {
   min-width: 0;
 }

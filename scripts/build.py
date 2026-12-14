@@ -25,7 +25,6 @@ STATIC_ASSETS = (
     "assets/app-lineup/kotoribiyori.png",
     "assets/app-lineup/kuruma-henro-route.png",
     "assets/app-lineup/koe.png",
-    "assets/app-lineup/donari.png",
 )
 
 
