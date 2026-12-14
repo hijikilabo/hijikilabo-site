@@ -19,7 +19,7 @@ STATIC_ASSETS = (
     "assets/app-lineup/hitome.png",
     "assets/app-lineup/tsuzuri.png",
     "assets/app-lineup/utsusu.png",
-    "assets/app-lineup/sekai-meguri.png",
+    "assets/app-lineup/sekai-meguri-stamp.png",
     "assets/app-lineup/kanlog.png",
     "assets/app-lineup/tatekae.png",
     "assets/app-lineup/kotoribiyori.png",
