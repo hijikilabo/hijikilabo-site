@@ -11,7 +11,10 @@ from urllib.parse import quote, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 WORKS_MARKER = "<!-- WORKS_SECTION -->"
-STATIC_FILES = ("privacy.html", "404.html", "favicon.svg", ".nojekyll")
+STATIC_FILES = (
+    "privacy.html", "404.html", "favicon.svg", ".nojekyll",
+    "totonoeru/privacy.html", "totonoeru/support.html",
+)
 STATIC_ASSETS = (
     "assets/css/style.css",
     "assets/og.png",
