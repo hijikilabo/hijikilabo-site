@@ -14,13 +14,14 @@ WORKS_MARKER = "<!-- WORKS_SECTION -->"
 STATIC_FILES = (
     "privacy.html", "404.html", "favicon.svg", ".nojekyll",
     "totonoeru/privacy.html", "totonoeru/support.html",
+    "tsuranaru/privacy.html", "tsuranaru/support.html",
 )
 STATIC_ASSETS = (
     "assets/css/style.css",
     "assets/og.png",
     "assets/hero-layers-03a.webp",
     "assets/app-lineup/hitome.png",
-    "assets/app-lineup/tsuzuri.png",
+    "assets/app-lineup/tsuranaru.png",
     "assets/app-lineup/utsusu.png",
     "assets/app-lineup/sekai-meguri-stamp.png",
     "assets/app-lineup/kanlog.png",
