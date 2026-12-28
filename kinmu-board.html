@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>勤務ボード。 | ひじきLABO</title>
+    <meta name="description" content="紙の勤務表を撮影して、職場のみんなが最新版を見られるようにするWebアプリ。" />
+    <meta
+      property="og:description"
+      content="公式Webサイトとお問い合わせ情報の取り扱いについて。"
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="canonical" href="https://hijikilabo.com/kinmu-board.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:site_name" content="ひじきLABO / HIJIKI LABO" />
+    <meta property="og:title" content="勤務ボード。 | ひじきLABO" />
+    <meta property="og:description" content="紙の勤務表を撮影して、職場のみんなが最新版を見られるようにするWebアプリ。" />
+    <meta property="og:url" content="https://hijikilabo.com/kinmu-board.html" />
+    <meta property="og:image" content="https://hijikilabo.com/assets/og.png" />
+  <style>
+    .kb{max-width:760px;margin-inline:auto;padding-block:48px 80px;font-size:16px}
+    .kb h1{font-size:clamp(30px,6vw,44px);margin:0 0 12px}
+    .kb h2{font-size:22px;margin:56px 0 12px}
+    .kb p,.kb li{margin:0 0 12px}
+    .kb figure{margin:24px 0}.kb figure img{display:block;width:100%;height:auto}
+    .kb figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+    .kb .state{display:inline-block;border:1px solid var(--green);border-radius:4px;padding:2px 10px;font-size:14px}
+    .kb .note{border:1px solid var(--line);border-left:4px solid var(--green);background:var(--white);padding:18px 20px}
+    .kb .note p:last-child{margin:0}
+  </style>
+  </head>
+  <body>
+    <a class="skip-link" href="./#main">本文へスキップ</a>
+    <div class="document-header">
+      <header class="site-header wrap">
+        <a class="brand" href="./" aria-label="ひじきLABO トップページ"
+          ><span class="brand-symbol" aria-hidden="true">h<span>:</span></span
+          ><span>ひじきLABO<small>HIJIKI LABO</small></span></a
+        >
+        <nav aria-label="メインナビゲーション">
+          <a href="./">トップページへ <span aria-hidden="true">↗</span></a>
+        </nav>
+      </header>
+    </div>
+    <main id="main" class="wrap kb" tabindex="-1">
+      <p class="state">限定運用中（一般配布はしていません）</p>
+      <h1>勤務ボード。</h1>
+      <p>紙の勤務表を撮って、みんなで最新版を見る。</p>
+
+      <h2>先の勤務は、少しずつ決まっていく</h2>
+      <p>勤務表は、一度で完成するとは限りません。先の予定が少しずつ決まり、書き足され、ときには差し替わります。</p>
+      <p>それでも、手元に届くのは紙だけ。そんな職場は少なくないと思います。</p>
+      <ul>
+        <li>次の勤務を確かめに、貼り出し場所まで見に行く</li>
+        <li>写真を撮ったけれど、どれが最新か分からない</li>
+        <li>細かいマス目で、自分の行を見失う</li>
+      </ul>
+      <figure><img src="assets/kinmu-board/01-paper.svg" width="720" height="400" alt="予定が少しずつ書き足される紙の勤務表" /><figcaption>勤務表は説明用の架空の見本です。</figcaption></figure>
+
+      <h2>紙はそのまま。撮って共有するだけ</h2>
+      <p>勤務表の作り方は変えません。変わったときに、気づいた人がスマホで撮って共有します。表の範囲を自動で切り出し、傾きを直します。うまくいかないときは、四隅を手で合わせられます。</p>
+      <figure><img src="assets/kinmu-board/02-correct.svg" width="720" height="400" alt="斜めの写真がまっすぐに補正される" /><figcaption>補正の流れのイメージです。</figcaption></figure>
+
+      <h2>最新版がひとつ、手元に</h2>
+      <ul>
+        <li>ログインした職場のメンバーが、同じ最新版を見られます</li>
+        <li>自分の行と見たい日を、枠で目立たせられます</li>
+        <li>いつ更新されたかが分かります</li>
+        <li>前の版は、一定の範囲で履歴から見返せます</li>
+        <li>短いお知らせを、メンバーに伝えられます</li>
+      </ul>
+      <figure><img src="assets/kinmu-board/03-phone.svg" width="720" height="600" alt="スマホで勤務表の自分の行と日付を強調している画面" /><figcaption>画面は説明用のイメージで、実際の画面とは異なります。</figcaption></figure>
+
+      <h2>ご理解いただきたいこと</h2>
+      <div class="note">
+        <p>勤務ボード。は、限られた職場に合わせて運用しているアプリです。一般公開や配布はしていません。</p>
+        <p>写真を見やすく共有する仕組みで、勤務の内容を自動で読み取って確定するものではありません。正式な内容は、職場の勤務表で確認します。</p>
+        <p>勤務表には名前が載るため、見られる人を限る仕組みと、職場のルールの確認が欠かせません。</p>
+      </div>
+      <p style="margin-top:32px"><a href="./#apps">アプリ一覧へ戻る</a></p>
+    </main>
+    <footer class="site-footer wrap ">
+      <a class="footer-brand" href="./"
+        >ひじきLABO <small>HIJIKI LABO</small></a
+      >
+      <div class="footer-links">
+        <a href="mailto:contact@hijikilabo.com">お問い合わせ</a
+        ><a href="privacy.html">プライバシーポリシー</a>
+      </div>
+      <small class="copyright">© 2026 HIJIKI LABO</small>
+    </footer>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "426883c1f1a24faebdcfbc26fed3809a"}'></script><!-- End Cloudflare Web Analytics -->
+  </body>
+</html>

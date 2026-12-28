@@ -31,6 +31,7 @@
 | `index.html` | 事業紹介・取り組み・開発姿勢・連絡先 |
 | `data/works.json` | 公開作品の情報をまとめるJSON。現在は空の配列 |
 | `assets/works/` | 登録した公開作品のアイコン置き場（最初の登録時に作成） |
+| `kinmu-board.html`・`assets/kinmu-board/` | 限定運用アプリ「勤務ボード。」の紹介と説明用の架空の画像。アプリのURLや職場の情報は載せない |
 | `privacy.html` | 当サイトの情報取り扱い方針 |
 | `404.html` | 存在しないURLからの復帰ページ |
 | `assets/css/style.css` | レスポンシブ表示・フォーカス・動きを減らす設定 |
