@@ -12,7 +12,7 @@ from urllib.parse import quote, urlsplit
 ROOT = Path(__file__).resolve().parent.parent
 WORKS_MARKER = "<!-- WORKS_SECTION -->"
 STATIC_FILES = (
-    "kinmu-board.html", "privacy.html", "404.html", "favicon.svg", ".nojekyll",
+    "kinmu-board.html", "kinmu-board-story.html", "privacy.html", "404.html", "favicon.svg", ".nojekyll",
     "totonoeru/privacy.html", "totonoeru/support.html",
     "tsuranaru/privacy.html", "tsuranaru/support.html",
     "kurumahenro/privacy.html", "kurumahenro/support.html",
