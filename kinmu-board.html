@@ -8,6 +8,7 @@
     <meta name="description" content="紙の勤務表を撮影して、職場のみんなが最新版を見られるようにするWebアプリ。" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/kinmu-board/paper.css" />
     <link rel="canonical" href="https://hijikilabo.com/kinmu-board.html" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="ja_JP" />
@@ -15,18 +16,7 @@
     <meta property="og:title" content="勤務ボード。 | ひじきLABO" />
     <meta property="og:description" content="紙の勤務表を撮影して、職場のみんなが最新版を見られるようにするWebアプリ。" />
     <meta property="og:url" content="https://hijikilabo.com/kinmu-board.html" />
-    <meta property="og:image" content="https://hijikilabo.com/assets/og.png" />
-  <style>
-    .kb{max-width:760px;margin-inline:auto;padding-block:48px 80px;font-size:16px}
-    .kb h1{font-size:clamp(30px,6vw,44px);margin:0 0 12px}
-    .kb h2{font-size:22px;margin:56px 0 12px}
-    .kb p,.kb li{margin:0 0 12px}
-    .kb figure{margin:24px 0}.kb figure img{display:block;width:100%;height:auto}
-    .kb figcaption{font-size:13px;color:var(--muted);margin-top:8px}
-    .kb .state{display:inline-block;border:1px solid var(--green);border-radius:4px;padding:2px 10px;font-size:14px}
-    .kb .note{border:1px solid var(--line);border-left:4px solid var(--green);background:var(--white);padding:18px 20px}
-    .kb .note p:last-child{margin:0}
-  </style>
+    <meta property="og:image" content="https://hijikilabo.com/assets/kinmu-board/og.png" />
   </head>
   <body>
     <a class="skip-link" href="./#main">本文へスキップ</a>
@@ -42,10 +32,13 @@
       </header>
     </div>
     <main id="main" class="wrap kb" tabindex="-1">
+      <div class="poster"><p class="vertical">来週のシフト、<br />まだちゃんと知らない。</p><img src="assets/kinmu-board/00-harigami.svg" width="430" height="330" alt="" /></div>
+      <div class="intro">
       <p class="state">一般配布はしていません</p>
       <h1>勤務ボード。</h1>
       <p>紙の勤務表を撮って、みんなで最新版を見る。</p>
-      <p><a href="kinmu-board-story.html">ものがたりで読む</a></p>
+      <p><a class="story-link" href="kinmu-board-story.html">ものがたりで読む</a></p>
+      </div>
 
       <h2>先の勤務は、少しずつ決まっていく</h2>
       <p>勤務表は、一度で完成するとは限りません。先の予定が少しずつ決まり、書き足され、ときには差し替わります。</p>
@@ -55,14 +48,16 @@
         <li>写真を撮ったけれど、どれが最新か分からない</li>
         <li>細かいマス目で、自分の行を見失う</li>
       </ul>
-      <figure><img src="assets/kinmu-board/01-paper.svg" width="720" height="400" alt="予定が少しずつ書き足される紙の勤務表" /><figcaption>勤務表は説明用の架空の見本です。</figcaption></figure>
+      <figure><img src="assets/kinmu-board/01-paper.svg" width="720" height="440" alt="予定が少しずつ書き足される紙の勤務表" /><figcaption>勤務表は説明用の架空の見本です。</figcaption></figure>
 
       <h2>紙はそのまま。撮って共有するだけ</h2>
       <p>勤務表の作り方は変えません。変わったときに、気づいた人がスマホで撮って共有します。表の範囲を自動で切り出し、傾きを直します。うまくいかないときは、四隅を手で合わせられます。</p>
-      <figure><img src="assets/kinmu-board/02-correct.svg" width="720" height="400" alt="斜めの写真がまっすぐに補正される" /><figcaption>補正の流れのイメージです。</figcaption></figure>
+      <figure><img src="assets/kinmu-board/02-correct.svg" width="720" height="330" alt="斜めの写真がまっすぐに補正される" /><figcaption>補正の流れのイメージです。</figcaption></figure>
       <h2>印刷する前の、パソコンの画面でも</h2>
       <p>撮れるのは紙だけではありません。Excelなどで作った勤務表を、パソコンのモニターに映したまま撮っても共有できます。印刷を待たずに、変わった内容を伝えられます。</p>
       <p>表の全体が入るように、正面から撮るのがコツです。画面の反射や縞模様が強いときは、四隅を手で合わせるか、撮り直しが必要になることがあります。</p>
+
+      <figure><img src="assets/kinmu-board/04-monitor.svg" width="720" height="380" alt="パソコンのモニターに映した勤務表をスマホで撮っているところ" /><figcaption>撮り方のイメージです。</figcaption></figure>
 
       <h2>最新版がひとつ、手元に</h2>
       <ul>
@@ -72,7 +67,7 @@
         <li>前の版は、一定の範囲で履歴から見返せます</li>
         <li>短いお知らせを、メンバーに伝えられます</li>
       </ul>
-      <figure><img src="assets/kinmu-board/03-phone.svg" width="720" height="600" alt="スマホで勤務表の自分の行と日付を強調している画面" /><figcaption>画面は説明用のイメージで、実際の画面とは異なります。</figcaption></figure>
+      <figure><img src="assets/kinmu-board/03-phone.svg" width="720" height="790" alt="スマホで勤務表の自分の行と日付を強調している画面" /><figcaption>画面は説明用のイメージで、実際の画面とは異なります。</figcaption></figure>
 
       <h2>ご理解いただきたいこと</h2>
       <div class="note">

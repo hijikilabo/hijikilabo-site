@@ -8,6 +8,7 @@
     <meta name="description" content="紙の勤務表がある職場の毎日を、八つの場面で紹介します。" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/kinmu-board/paper.css" />
     <link rel="canonical" href="https://hijikilabo.com/kinmu-board-story.html" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="ja_JP" />
@@ -15,40 +16,34 @@
     <meta property="og:title" content="勤務ボード。のものがたり | ひじきLABO" />
     <meta property="og:description" content="紙の勤務表がある職場の毎日を、八つの場面で紹介します。" />
     <meta property="og:url" content="https://hijikilabo.com/kinmu-board-story.html" />
-    <meta property="og:image" content="https://hijikilabo.com/assets/og.png" />
+    <meta property="og:image" content="https://hijikilabo.com/assets/kinmu-board/og.png" />
   <style>
-    .story{max-width:760px;margin-inline:auto;padding-block:48px 80px;font-size:16px}
-    .story h1,.story h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:500;line-height:1.55}
-    .story h1{font-size:clamp(32px,8vw,48px);margin:16px 0}
-    .story h2{font-size:clamp(22px,5.4vw,28px);margin:4px 0 16px}
+    .story h2{font-size:clamp(23px,5.8vw,30px);font-weight:600;line-height:1.55;margin:6px 0 20px}
     .story p{margin:0 0 14px}
-    .story .state{display:inline-block;border:1px solid var(--green);border-radius:4px;padding:0 10px;font-size:14px;margin:0}
     .story .lead{font-size:18px}
     .story .fiction{font-size:14px;color:var(--muted)}
-    .story section{border-left:2px solid var(--line);padding:0 0 8px 20px;margin-top:64px}
+    .story section{margin-top:104px}
     .story .when{font-size:14px;color:var(--muted);margin:0}
-    .story .when span{color:var(--green);font-weight:700;margin-right:12px}
-    .story figure{margin:24px 0}
-    .story figure img{display:block;width:100%;height:auto}
-    .story figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+    .story .when span{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:16px;font-weight:600;color:var(--green);margin-right:12px}
     .story .talk{display:flex;flex-direction:column;gap:10px;margin:0 0 20px}
-    .story .talk p{margin:0;max-width:85%;padding:8px 14px;border-radius:14px;border:1px solid var(--line);background:var(--white)}
-    .story .talk .me{align-self:flex-end;background:#e3ecdf}
+    .story .talk p{margin:0;max-width:85%;padding:8px 14px;border-radius:4px;background:var(--white);box-shadow:0 1px 3px #33443a1f}
+    .story .talk .me{align-self:flex-end;background:#dfe7db}
     .story .talk p::before{content:"友人";display:block;font-size:12px;color:var(--muted)}
     .story .talk .me::before{content:"わたし"}
     .story .shots{list-style:none;padding:0;margin:0 0 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-    .story .shots li{aspect-ratio:1;border:1px solid var(--line);border-radius:6px;background:repeating-linear-gradient(var(--white) 0 15px,var(--line) 15px 16px);display:flex;flex-direction:column;justify-content:flex-end;padding:8px;font-size:14px}
+    .story .shots li{aspect-ratio:1;border-radius:2px;box-shadow:0 1px 2px #33443a1f,0 5px 12px #33443a1a;background:repeating-linear-gradient(var(--white) 0 15px,#e3e7de 15px 16px);display:flex;flex-direction:column;justify-content:flex-end;padding:8px;font-size:14px}
+    .story .shots li:nth-child(1){transform:rotate(-1.6deg)}.story .shots li:nth-child(2){transform:rotate(1.2deg)}.story .shots li:nth-child(3){transform:rotate(-.6deg)}
     .story .shots small{background:var(--white);font-size:13px}
     .story .stack{position:relative;height:250px;max-width:360px;margin:24px auto}
-    .story .stack i,.story .stack b{position:absolute;left:0;top:0;width:76%;height:190px;border:1px solid #a9b5a6;background:var(--white);border-radius:3px}
+    .story .stack i,.story .stack b{position:absolute;left:0;top:0;width:76%;height:190px;background:#f4f4ec;border-radius:2px;box-shadow:0 1px 3px #33443a40}
     .story .stack i:nth-child(1){transform:translate(72px,42px)}
     .story .stack i:nth-child(2){transform:translate(48px,28px)}
     .story .stack i:nth-child(3){transform:translate(24px,14px)}
-    .story .stack b{display:grid;place-items:center;background:repeating-linear-gradient(var(--white) 0 23px,var(--line) 23px 24px);font-weight:600}
+    .story .stack b{display:grid;place-items:center;background:repeating-linear-gradient(var(--white) 0 23px,#e3e7de 23px 24px);font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:600;transform:rotate(-1.2deg);box-shadow:0 2px 10px #33443a33}
+    .story .stack b:before{content:"";position:absolute;top:-12px;left:50%;width:80px;height:25px;margin-left:-40px;background:#d9cfa9;opacity:.9}
     .story .stack small{position:absolute;right:0;bottom:0;font-size:14px;color:var(--muted)}
-    .story .note{margin-top:64px;border:1px solid var(--line);border-left:4px solid var(--green);background:var(--white);padding:20px}
-    .story .note h2{font-size:20px}
-    .story .note p:last-child{margin:0}
+    .story .note{margin-top:104px}
+    .story .note h2{font-size:21px}
   </style>
   </head>
   <body>
@@ -65,11 +60,12 @@
       </header>
     </div>
     <main id="main" class="wrap story" tabindex="-1">
-<p class="state">一般配布はしていません</p>
+<div class="poster"><p class="vertical">明日の勤務を、<br />いつもの場所で。</p><img src="assets/kinmu-board/00-harigami.svg" width="430" height="330" alt="" /></div>
+<div class="intro"><p class="state">一般配布はしていません</p>
 <h1>勤務ボード。の<br>ものがたり</h1>
 <p class="lead">紙の勤務表を撮って、みんなで最新版を見る。そのアプリがある毎日を、八つの場面でご紹介します。</p>
-<p class="fiction">登場する人物と出来事は、説明のための架空のものです。</p>
-<section aria-labelledby="s1"><p class="when"><span>第1話</span>月末の夜、自宅で</p><h2 id="s1">ひと月の予定は、ざっくり分かる</h2><div class="talk" role="group" aria-label="友人とのメッセージ"><p class="them">来月の第2土曜、空いてる？ ごはん行こうよ</p><p class="me">今のところ休み！ でも、ちょっと動くかも</p><p class="them">じゃあ、近くなったら教えて</p></div><p>居残り日勤の日、待機の日、休みの日。ひと月分のおおまかな予定は、勤務表で分かります。けれど、それは「今のところ」の予定です。</p><figure><img src="assets/kinmu-board/01-paper.svg" alt="予定が少しずつ書き足される紙の勤務表の見本"><figcaption>勤務表は説明用の架空の見本です。</figcaption></figure></section><section aria-labelledby="s2"><p class="when"><span>第2話</span>たとえば、こんな職場</p><h2 id="s2">なぜ、紙で配られるのか</h2><p>勤務表を作るパソコンは、ネットにつながっていません。できあがった表を、そこから一人ひとりへ送ることはできません。</p><p>だから、予定が変わるたびに印刷して、壁に貼ります。</p><p>経緯を残すために、修正前の紙は捨てません。右の裏側に、一枚、また一枚と増えていきます。</p><div class="stack" role="img" aria-label="壁に貼った最新の勤務表の右裏側に、修正前の紙が何枚も重なっている図"><i></i><i></i><i></i><b>最新の勤務表</b><small>修正前の紙</small></div></section><section aria-labelledby="s3"><p class="when"><span>第3話</span>寝る前に、ふと</p><h2 id="s3">明日のわたしは、どこの担当？</h2><p>出勤する日は分かっています。でも、1週間後の持ち場はまだ分かりません。</p><p>明日のポジションは何だろう。準備しておきたいことがあるのに。気になっても、手元では確かめられません。</p><p>だからこれまでは、表が更新されるたびに、それぞれが写真を撮って保存していました。</p></section><section aria-labelledby="s4"><p class="when"><span>第4話</span>二週間後の帰り道</p><h2 id="s4">予定は、刻々と変わる</h2><ul class="shots" aria-label="写真フォルダにある勤務表の写真"><li>勤務表<small>3日前？</small></li><li>勤務表<small>先週</small></li><li>勤務表<small>いつのだろう</small></li></ul><p>前はなかった誰かの有給が入っている。代休が別の日に移っている。同じ月の中でも、勤務表は少しずつ姿を変えます。</p><p>写真フォルダには、よく似た写真が何枚も。いま見ているのは、最新でしょうか。</p></section><section aria-labelledby="s5"><p class="when"><span>第5話</span>ある日の昼休み</p><h2 id="s5">気づいた人が、一枚撮る</h2><p>青木さんが、更新に気づきました。勤務ボード。を開いて、紙を一枚撮ります。</p><p>斜めから撮っても、表の範囲を切り出して傾きを直します。うまくいかないときは、四隅を指で合わせるだけ。</p><p>表の作り方も、印刷して貼る流れも変えません。ひとりが撮れば、みんなが同じ一枚を見られます。</p><figure><img src="assets/kinmu-board/02-correct.svg" alt="斜めに撮った勤務表がまっすぐに補正されるイメージ"><figcaption>補正の流れのイメージです。</figcaption></figure></section><section aria-labelledby="s6"><p class="when"><span>第6話</span>その日の帰りの電車</p><h2 id="s6">職場に戻らなくても、確かめられる</h2><p>ログインすると、共有された最新版が出てきます。いつ更新されたかも分かります。</p><p>自分の行と、気になる日を枠で目立たせる。増えた有給も、移った代休も、手元で確かめられます。</p><p>壁の紙の裏をめくらなくても、前の版は一定の範囲で履歴から見返せます。</p><figure><img src="assets/kinmu-board/03-phone.svg" alt="スマホで勤務表の自分の行と日付を強調している画面のイメージ"><figcaption>画面は説明用のイメージで、実際の画面とは異なります。</figcaption></figure></section><section aria-labelledby="s7"><p class="when"><span>第7話</span>熱が出た朝</p><h2 id="s7">今日は、何人いるんだろう</h2><p>急な体調不良で、休むことになりました。連絡は入れたものの、気がかりが残ります。「今日は何人出勤だろう。わたしが抜けて、回るのかな」</p><p>職場へ向かう人も同じです。何人いるのかは、着いてみるまで分かりません。</p><p>そんな朝も、最新の勤務表を開けば、今日の顔ぶれを確かめる手がかりになります。短いお知らせで「本日、1名お休みです」と伝えることもできます。体調や理由まで書く必要はありません。</p><p class="fiction">人数は自動では数えません。急な変更は、誰かが写真やお知らせを更新すると反映されます。お知らせにスマホへの通知はありません。</p></section><section aria-labelledby="s8"><p class="when"><span>第8話</span>第2土曜の少し前</p><h2 id="s8">「やっぱり行けるよ」</h2><div class="talk" role="group" aria-label="友人への返事"><p class="me">最新の勤務表を見た。第2土曜、休みのまま。行けるよ！</p><p class="them">やった。お店さがすね</p></div><p>明日の持ち場、来週の休み、今朝の職場。「どうなっているんだろう」という小さな不安を、ひとつずつ減らしていく。勤務ボード。は、その手助けになりたいと考えています。</p></section>
+<p class="fiction">登場する人物と出来事は、説明のための架空のものです。</p></div>
+<section aria-labelledby="s1"><p class="when"><span>第1話</span>月末の夜、自宅で</p><h2 id="s1">ひと月の予定は、ざっくり分かる</h2><div class="talk" role="group" aria-label="友人とのメッセージ"><p class="them">来月の第2土曜、空いてる？ ごはん行こうよ</p><p class="me">今のところ休み！ でも、ちょっと動くかも</p><p class="them">じゃあ、近くなったら教えて</p></div><p>居残り日勤の日、待機の日、休みの日。ひと月分のおおまかな予定は、勤務表で分かります。けれど、それは「今のところ」の予定です。</p><figure><img src="assets/kinmu-board/01-paper.svg" width="720" height="440" alt="予定が少しずつ書き足される紙の勤務表の見本"><figcaption>勤務表は説明用の架空の見本です。</figcaption></figure></section><section aria-labelledby="s2"><p class="when"><span>第2話</span>たとえば、こんな職場</p><h2 id="s2">なぜ、紙で配られるのか</h2><p>勤務表を作るパソコンは、ネットにつながっていません。できあがった表を、そこから一人ひとりへ送ることはできません。</p><p>だから、予定が変わるたびに印刷して、壁に貼ります。</p><p>経緯を残すために、修正前の紙は捨てません。右の裏側に、一枚、また一枚と増えていきます。</p><div class="stack" role="img" aria-label="壁に貼った最新の勤務表の右裏側に、修正前の紙が何枚も重なっている図"><i></i><i></i><i></i><b>最新の勤務表</b><small>修正前の紙</small></div></section><section aria-labelledby="s3"><p class="when"><span>第3話</span>寝る前に、ふと</p><h2 id="s3">明日のわたしは、どこの担当？</h2><p>出勤する日は分かっています。でも、1週間後の持ち場はまだ分かりません。</p><p>明日のポジションは何だろう。準備しておきたいことがあるのに。気になっても、手元では確かめられません。</p><p>だからこれまでは、表が更新されるたびに、それぞれが写真を撮って保存していました。</p></section><section aria-labelledby="s4"><p class="when"><span>第4話</span>二週間後の帰り道</p><h2 id="s4">予定は、刻々と変わる</h2><ul class="shots" aria-label="写真フォルダにある勤務表の写真"><li>勤務表<small>3日前？</small></li><li>勤務表<small>先週</small></li><li>勤務表<small>いつのだろう</small></li></ul><p>前はなかった誰かの有給が入っている。代休が別の日に移っている。同じ月の中でも、勤務表は少しずつ姿を変えます。</p><p>写真フォルダには、よく似た写真が何枚も。いま見ているのは、最新でしょうか。</p></section><section aria-labelledby="s5"><p class="when"><span>第5話</span>ある日の昼休み</p><h2 id="s5">気づいた人が、一枚撮る</h2><p>青木さんが、更新に気づきました。勤務ボード。を開いて、紙を一枚撮ります。</p><p>斜めから撮っても、表の範囲を切り出して傾きを直します。うまくいかないときは、四隅を指で合わせるだけ。</p><p>表の作り方も、印刷して貼る流れも変えません。ひとりが撮れば、みんなが同じ一枚を見られます。</p><figure><img src="assets/kinmu-board/02-correct.svg" width="720" height="330" alt="斜めに撮った勤務表がまっすぐに補正されるイメージ"><figcaption>補正の流れのイメージです。</figcaption></figure></section><section aria-labelledby="s6"><p class="when"><span>第6話</span>その日の帰りの電車</p><h2 id="s6">職場に戻らなくても、確かめられる</h2><p>ログインすると、共有された最新版が出てきます。いつ更新されたかも分かります。</p><p>自分の行と、気になる日を枠で目立たせる。増えた有給も、移った代休も、手元で確かめられます。</p><p>壁の紙の裏をめくらなくても、前の版は一定の範囲で履歴から見返せます。</p><figure><img src="assets/kinmu-board/03-phone.svg" width="720" height="790" alt="スマホで勤務表の自分の行と日付を強調している画面のイメージ"><figcaption>画面は説明用のイメージで、実際の画面とは異なります。</figcaption></figure></section><section aria-labelledby="s7"><p class="when"><span>第7話</span>熱が出た朝</p><h2 id="s7">今日は、何人いるんだろう</h2><p>急な体調不良で、休むことになりました。連絡は入れたものの、気がかりが残ります。「今日は何人出勤だろう。わたしが抜けて、回るのかな」</p><p>職場へ向かう人も同じです。何人いるのかは、着いてみるまで分かりません。</p><p>そんな朝も、最新の勤務表を開けば、今日の顔ぶれを確かめる手がかりになります。短いお知らせで「本日、1名お休みです」と伝えることもできます。体調や理由まで書く必要はありません。</p><p class="fiction">人数は自動では数えません。急な変更は、誰かが写真やお知らせを更新すると反映されます。お知らせにスマホへの通知はありません。</p></section><section aria-labelledby="s8"><p class="when"><span>第8話</span>第2土曜の少し前</p><h2 id="s8">「やっぱり行けるよ」</h2><div class="talk" role="group" aria-label="友人への返事"><p class="me">最新の勤務表を見た。第2土曜、休みのまま。行けるよ！</p><p class="them">やった。お店さがすね</p></div><p>明日の持ち場、来週の休み、今朝の職場。「どうなっているんだろう」という小さな不安を、ひとつずつ減らしていく。勤務ボード。は、その手助けになりたいと考えています。</p></section>
 <div class="note"><h2>ものがたりの外の、大事な約束</h2>
 <p>勤務ボード。は、一般公開や配布をしていないアプリです。このページでは、紹介だけを載せています。</p>
 <p>写真を見やすく共有する仕組みで、勤務の内容を自動で読み取って確定するものではありません。正式な内容は、職場の勤務表で確認します。</p>

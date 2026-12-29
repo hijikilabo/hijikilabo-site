@@ -1,0 +1,29 @@
+/* 勤務ボード。の2ページだけの見た目。アプリと同じ「壁の貼り紙」。 */
+:root{--wall:#f4f4ed;--leaf:#38594a;--muted:#56675d;--line:#d5dbd0;--green:#38594a}
+html{background:var(--wall)}
+body{background:linear-gradient(115deg,#f8f7f1,#f0f1ea 60%,#e8ebe3)}
+.kb,.story{max-width:760px;margin-inline:auto;padding-block:0 96px;font-size:16px}
+.kb h1,.kb h2,.story h1,.story h2{font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",serif;letter-spacing:.06em}
+.kb p,.kb li{margin:0 0 12px}
+.kb h2{font-size:clamp(22px,5.6vw,28px);font-weight:600;line-height:1.6;margin:88px 0 16px}
+.kb figure,.story figure{margin:32px 0 0}
+.kb figure img,.story figure img{display:block;width:100%;height:auto}
+.kb figure img[src*="03-phone"],.story figure img[src*="03-phone"]{max-width:560px;margin-inline:auto}
+.kb figcaption,.story figcaption{font-size:14px;color:var(--muted);margin-top:14px;text-align:center}
+.kb .state,.story .state{display:inline-block;border:1px solid #aab6ab;border-radius:3px;padding:0 10px;font-size:14px;margin:0;color:var(--muted)}
+.kb ul{list-style:none;padding:0;margin:20px 0}
+.kb li{border-bottom:1px solid var(--line);padding:0 2px 12px}
+
+/* 冒頭：縦書きの一文と貼り紙 */
+.poster{position:relative;height:clamp(470px,72vw,620px)}
+.poster .vertical{position:absolute;top:48px;right:4%;margin:0;writing-mode:vertical-rl;font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",serif;font-weight:300;font-size:clamp(29px,5.6vw,44px);line-height:1.95;letter-spacing:.12em;white-space:nowrap}
+.poster img{position:absolute;left:-8px;bottom:24px;width:min(56%,390px);height:auto}
+.intro{padding-top:20px}
+.intro h1{font-size:clamp(32px,7vw,46px);font-weight:600;line-height:1.5;margin:14px 0 10px}
+
+/* 紙：注意書き・会話など */
+.kb .note,.story .note{position:relative;background:#fff;border:0;border-radius:2px;padding:40px 28px 28px;box-shadow:0 1px 2px #33443a1f,0 10px 24px #33443a1f}
+.kb .note:before,.story .note:before{content:"";position:absolute;top:-13px;left:50%;width:92px;height:27px;margin-left:-46px;background:#d9cfa9;opacity:.9;transform:rotate(-1.4deg)}
+.kb .note p:last-child,.story .note p:last-child{margin:0}
+.story-link{display:inline-block;margin-top:14px;padding:10px 22px;border-radius:6px;background:var(--leaf);color:#fff;text-decoration:none}
+.story-link:hover{background:#2b473a;color:#fff}
