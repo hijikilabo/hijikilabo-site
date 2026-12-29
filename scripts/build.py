@@ -37,6 +37,8 @@ STATIC_ASSETS = (
     "assets/app-lineup/sawatte-wakaru.png",
     "assets/app-lineup/totonoeru.svg",
     "assets/app-lineup/hitotama.svg",
+    "assets/app-lineup/toubun.png",
+    "assets/app-lineup/akezuni.png",
 )
 
 
