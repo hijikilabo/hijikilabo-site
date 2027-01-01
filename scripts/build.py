@@ -16,6 +16,7 @@ STATIC_FILES = (
     "totonoeru/privacy.html", "totonoeru/support.html",
     "tsuranaru/privacy.html", "tsuranaru/support.html",
     "kurumahenro/privacy.html", "kurumahenro/support.html",
+    "hitome/privacy.html", "hitome/support.html",
 )
 STATIC_ASSETS = (
     "assets/css/style.css",
